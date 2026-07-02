@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "type": "cppbuild",
+      "label": "C/C++: gcc.exe arquivo de build ativo",
+      "command": "C:\\MinGW\\bin\\gcc.exe",
+      "args": [
+        "-fdiagnostics-color=always",
+        "-g",
+        "main.c",
+        "characters.c",
+        "enemies.c",
+        "combat.c",
+        "dungeon.c",
+        "rooms.c",
+        "structs/queue.c",
+        "structs/stack.c",
+        "structs/linkedList.c",
+        "-o",
+        "${fileDirname}\\${fileBasenameNoExtension}.exe"
+      ],
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "Tarefa gerada pelo Depurador."
+    }
+  ],
+  "version": "2.0.0"
+}

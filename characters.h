@@ -1,4 +1,9 @@
-typedef struct {
+#ifndef CHARACTERS_H
+#define CHARACTERS_H
+
+typedef struct Enemy Enemy;
+
+typedef struct Character {
   char name[50];
   int damage;
   int maxHp;
@@ -7,14 +12,14 @@ typedef struct {
   int classes;
 } Character;
 
-Character Warrior = {"Warrior", 2, 12, 12, 0, 1};
-
-Character Mage = {"Mage", 2, 8, 8, 0, 2};
-
-Character Cleric = {"Cleric", 2, 10, 10, 0, 3};
+extern Character Warrior;
+extern Character Mage;
+extern Character Cleric;
 
 void warriorAttack(Character* character, Enemy* target);
 void mageAttack(Character* character, Enemy* target1, Enemy* target2, Enemy* target3);
 void heal(Character* character);
-void doDamage(Character* character, int amount);
+void doDamage(void* entity, int amount);
 int isCharacterAlive(Character* character);
+
+#endif

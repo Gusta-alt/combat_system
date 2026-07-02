@@ -1,6 +1,9 @@
-#include "characters.h"
+#ifndef ENEMIES_H
+#define ENEMIES_H
 
-typedef struct {
+typedef struct Character Character;
+
+typedef struct Enemy {
   char name[50];
   int damage;
   int maxHp;
@@ -8,5 +11,9 @@ typedef struct {
   int dexterity;
 } Enemy;
 
+extern Enemy Goblin;
+
 int isEnemyAlive(Enemy* enemy);
 void enemyAttack(Enemy* enemy, Character* target);
+
+#endif
