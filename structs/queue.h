@@ -1,3 +1,6 @@
+#ifndef QUEUE_H
+#define QUEUE_H
+
 #include "../characters.h"
 #include "../enemies.h"
 
@@ -9,3 +12,5 @@ typedef struct {
 
 void rollDex(Combatant* combatant);
 void orderQueue(Combatant* combatants, int size);
+
+#endif

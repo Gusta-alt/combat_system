@@ -6,16 +6,6 @@ Character Warrior = {"Warrior", 2, 12, 12, 0, 1};
 Character Mage = {"Mage", 2, 8, 8, 0, 2};
 Character Cleric = {"Cleric", 2, 10, 10, 0, 3};
 
-void doDamage(void* entity, int amount) {
-    Character* target = (Character*)entity;
-    if (target != NULL && target->currentHp > 0) {
-        target->currentHp -= amount;
-        if (target->currentHp < 0) {
-            target->currentHp = 0;
-        }
-    }
-}
-
 void warriorAttack(Character* character, Enemy* target) {
         int damage = character->damage*2;
         doDamage(target, damage);

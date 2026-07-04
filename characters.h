@@ -16,10 +16,10 @@ extern Character Warrior;
 extern Character Mage;
 extern Character Cleric;
 
+void doDamage(void* entity, int amount);
 void warriorAttack(Character* character, Enemy* target);
 void mageAttack(Character* character, Enemy* target1, Enemy* target2, Enemy* target3);
 void heal(Character* character);
-void doDamage(void* entity, int amount);
 int isCharacterAlive(Character* character);
 
 #endif
